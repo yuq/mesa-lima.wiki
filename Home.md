@@ -3,6 +3,9 @@ Be able to run the following OGL application:
 * off-screen rendering: https://github.com/yuq/gfx/tree/master/gbm-surface
 * on-sreen rendering: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
 
+## Tested on
+* Allwinner A20/H3
+
 ## TODO
 ### mesa
 * GP compiler needs re-fine so that we can guarantee the vertex shader compilation succeed, Connor Abbott think out a new algorithm which should work, yuq is implementing it
