@@ -3,15 +3,28 @@ Be able to run the following OGL application:
 * off-screen rendering
   * simple triangle: https://github.com/yuq/gfx/tree/master/gbm-surface
   * vertex shader uniform: https://github.com/yuq/gfx/tree/master/gbm-surface-move
-* on-sreen rendering: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
+* on-screen rendering
+  * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
+  * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
 
 ## Tested on
 * Allwinner A20/H3
 
+## Build and install
+### common process
+1. build Linux kernel with lima driver from: https://github.com/yuq/linux-lima
+2. build mesa with lima driver by:
+```
+./configure --with-gallium-drivers=sun4i,lima --with-dri-drivers= \
+  --with-egl-platforms=drm --disable-xvmc --disable-vdpau --enable-debug
+```
+### buildroot
+For those who want to use buildroot:
+https://github.com/enunes/buildroot-external-lima
+
 ## TODO
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
-* Mesa renderonly lib support, Erico is working on it
 * PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
 * multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support, yuq is working on it
 * PP uniform support, command stream need be setup for PP uniform
@@ -26,6 +39,7 @@ Be able to run the following OGL application:
 ## Done
 ### mesa
 * GP compiler needs re-fine so that we can guarantee the vertex shader compilation succeed, Connor Abbott think out a new algorithm which should work
+* Mesa renderonly lib support
 ### kernel
 * PRIME export support
 
