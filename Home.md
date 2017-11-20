@@ -27,10 +27,12 @@ https://github.com/enunes/buildroot-external-lima
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
 * PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
+* both GP and PP compiler need control flow and other un-implemented instruction support
 * PP uniform support, command stream need be setup for PP uniform
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, and etc.
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
+* command stream setup for multi draw, flush at once, yuq is working on it
 ### kernel
 * New memory management for non-continuous buffer object
 * New task scheduler which can create a per OGL context fence context
