@@ -3,6 +3,7 @@ Be able to run the following OGL application:
 * off-screen rendering
   * simple triangle: https://github.com/yuq/gfx/tree/master/gbm-surface
   * vertex shader uniform: https://github.com/yuq/gfx/tree/master/gbm-surface-move
+  * multi varying: https://github.com/yuq/gfx/tree/master/gbm-surface-color
 * on-screen rendering
   * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
   * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
@@ -26,10 +27,10 @@ https://github.com/enunes/buildroot-external-lima
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
 * PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
-* multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support, yuq is working on it
 * PP uniform support, command stream need be setup for PP uniform
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, and etc.
+* fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
 ### kernel
 * New memory management for non-continuous buffer object
 * New task scheduler which can create a per OGL context fence context
@@ -40,6 +41,7 @@ https://github.com/enunes/buildroot-external-lima
 ### mesa
 * GP compiler needs re-fine so that we can guarantee the vertex shader compilation succeed, Connor Abbott think out a new algorithm which should work
 * Mesa renderonly lib support
+* multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support
 ### kernel
 * PRIME export support
 
