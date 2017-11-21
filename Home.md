@@ -23,6 +23,9 @@ Be able to run the following OGL application:
 For those who want to use buildroot:
 https://github.com/enunes/buildroot-external-lima
 
+### Tool
+https://github.com/yuq/mali-syscall-tracker
+
 ## TODO
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
