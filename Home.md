@@ -4,6 +4,7 @@ Be able to run the following OGL application:
   * simple triangle: https://github.com/yuq/gfx/tree/master/gbm-surface
   * vertex shader uniform: https://github.com/yuq/gfx/tree/master/gbm-surface-move
   * multi varying: https://github.com/yuq/gfx/tree/master/gbm-surface-color
+  * multi draw: https://github.com/yuq/gfx/tree/master/gbm-surface-draw
 * on-screen rendering
   * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
   * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
@@ -35,8 +36,8 @@ https://github.com/enunes/buildroot-external-lima
 * PP uniform support, command stream need be setup for PP uniform
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, and etc.
-* fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
-* command stream setup for multi draw, flush at once, yuq is working on it
+* fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
+* command stream setup refine for multi FBO and dynamic buffer size
 ### kernel
 * New memory management for non-continuous buffer object
 * New task scheduler which can create a per OGL context fence context
@@ -48,6 +49,7 @@ https://github.com/enunes/buildroot-external-lima
 * GP compiler needs re-fine so that we can guarantee the vertex shader compilation succeed, Connor Abbott think out a new algorithm which should work
 * Mesa renderonly lib support
 * multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support
+* command stream setup for multi draw, flush at once
 ### kernel
 * PRIME export support
 
