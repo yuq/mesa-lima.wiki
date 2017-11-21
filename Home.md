@@ -23,8 +23,9 @@ Be able to run the following OGL application:
 For those who want to use buildroot:
 https://github.com/enunes/buildroot-external-lima
 
-### Tool
-https://github.com/yuq/mali-syscall-tracker
+## Tool
+* dump the runtime close source mali driver memory for reverse engineering
+  * https://github.com/yuq/mali-syscall-tracker
 
 ## TODO
 ### mesa
