@@ -5,6 +5,8 @@ Be able to run the following OGL application:
   * vertex shader uniform: https://github.com/yuq/gfx/tree/master/gbm-surface-move
   * multi varying: https://github.com/yuq/gfx/tree/master/gbm-surface-color
   * multi draw: https://github.com/yuq/gfx/tree/master/gbm-surface-draw
+  * **kmscube**: https://github.com/yuq/kmscube
+    * ./kmscube -d -D /dev/dri/renderD128
 * on-screen rendering
   * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
   * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
