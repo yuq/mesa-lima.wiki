@@ -10,6 +10,8 @@ Be able to run the following OGL application:
 * on-screen rendering
   * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
   * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
+  * **kmscube**: https://cgit.freedesktop.org/mesa/kmscube/
+    * ./kmscube
 
 ## Tested on
 * Allwinner A20/H3
