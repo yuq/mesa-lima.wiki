@@ -42,11 +42,14 @@ https://github.com/enunes/buildroot-external-lima
 * command stream setup for other OGL purpose like clear, blend, depth, and etc.
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
 * command stream setup refine for multi FBO and dynamic buffer size
+* break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
+* Mali450 support
 ### kernel
 * New memory management for non-continuous buffer object
 * New task scheduler which can create a per OGL context fence context
 * DRM syncobj support
 * Power management
+* Mali450 support
 
 ## Done
 ### mesa
