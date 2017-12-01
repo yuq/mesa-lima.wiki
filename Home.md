@@ -35,6 +35,7 @@ https://github.com/enunes/buildroot-external-lima
 ## TODO
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
+  * force long last move to use reg
 * PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
 * both GP and PP compiler need control flow and other un-implemented instruction support
 * PP uniform support, command stream need be setup for PP uniform
@@ -44,11 +45,14 @@ https://github.com/enunes/buildroot-external-lima
 * command stream setup refine for multi FBO and dynamic buffer size
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * Mali450 support
+* optimization
+  * thread rendering that has dedicated render thread to submit command
 ### kernel
 * New memory management for non-continuous buffer object
 * New task scheduler which can create a per OGL context fence context
 * DRM syncobj support
 * Power management
+* Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency. If can't obtain the max mCLK freq from the GPU regs, we need to create a DTS entry for it
 * Mali450 support
 
 ## Done
