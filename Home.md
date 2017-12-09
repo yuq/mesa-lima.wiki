@@ -14,7 +14,11 @@ Be able to run the following OGL application:
     * ./kmscube
 
 ## Tested on
-* Allwinner A20/H3
+* Mali400
+  * Allwinner A20/H3
+  * Rockchip RK3188 (offscreen)
+* Mali450
+  * Rockchip RK3328 (offscreen)
 
 ## Build and install
 ### common process
@@ -44,7 +48,7 @@ https://github.com/enunes/buildroot-external-lima
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
 * command stream setup refine for multi FBO and dynamic buffer size
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
-* Mali450 support
+* Mali450 fully support
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
@@ -53,7 +57,7 @@ https://github.com/enunes/buildroot-external-lima
 * DRM syncobj support
 * Power management
 * Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency. If can't obtain the max mCLK freq from the GPU regs, we need to create a DTS entry for it
-* Mali450 support
+* Mali450 fully support, include multi group GP/PP, DLBU and DMA
 
 ## Done
 ### mesa
@@ -61,9 +65,11 @@ https://github.com/enunes/buildroot-external-lima
 * Mesa renderonly lib support
 * multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support
 * command stream setup for multi draw, flush at once
+* Mali450 initial support
 ### kernel
 * PRIME export support
+* Mali450 initial support
 
 ## Reference
 * Lima offical site: https://limadriver.org/
-* compiler: https://gitorious.org/open-gpu-tools/cwabbotts-open-gpu-tools/
+* compiler: https://gitorious.org/open-gpu-tools/cwabbotts-open-gpu-tools/ 
