@@ -44,7 +44,7 @@ https://github.com/enunes/buildroot-external-lima
 * both GP and PP compiler need control flow and other un-implemented instruction support
 * PP uniform support, command stream need be setup for PP uniform
 * texture support, both PP compiler and command stream need be changed
-* command stream setup for other OGL purpose like clear, blend, depth, and etc.
+* command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
 * command stream setup refine for multi FBO and dynamic buffer size
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
@@ -53,7 +53,7 @@ https://github.com/enunes/buildroot-external-lima
   * thread rendering that has dedicated render thread to submit command
 ### kernel
 * New memory management for non-continuous buffer object
-* New task scheduler which can create a per OGL context fence context
+* New task scheduler which can create a per OGL context fence context. We can use the new drm_sched which is from amdgpu and will be adopted by etnaviv too. drm_sched should be in Linux kernel 4.16.
 * DRM syncobj support
 * Power management
 * Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency. If can't obtain the max mCLK freq from the GPU regs, we need to create a DTS entry for it
