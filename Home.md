@@ -26,7 +26,7 @@ Be able to run the following OGL application:
 2. build mesa with lima driver by:
 ```
 ./configure --with-gallium-drivers=sun4i,lima --with-dri-drivers= \
-  --with-egl-platforms=drm --disable-xvmc --disable-vdpau --enable-debug
+  --with-platforms=drm,x11 --disable-xvmc --disable-vdpau --enable-debug
 ```
 ### buildroot
 For those who want to use buildroot:
