@@ -49,7 +49,8 @@ https://github.com/enunes/buildroot-external-lima
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * Mali450 fully support
 * reverse engineering
-  * PP uniform: confirm if data has to be fp16 and what's the double pointer for
+  * PP uniform: confirm if data has to be fp16 and what's the double pointer for. Refer
+    * https://github.com/yuq/mesa-lima/pull/11#issuecomment-352314647
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
