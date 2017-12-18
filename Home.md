@@ -42,13 +42,14 @@ https://github.com/enunes/buildroot-external-lima
   * force long last move to use reg
 * PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
 * both GP and PP compiler need control flow and other un-implemented instruction support
-* PP uniform support, command stream need be setup for PP uniform
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
 * command stream setup refine for multi FBO and dynamic buffer size
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * Mali450 fully support
+* reverse engineering
+  * PP uniform: confirm if data has to be fp16 and what's the double pointer for
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
@@ -66,6 +67,7 @@ https://github.com/enunes/buildroot-external-lima
 * multi varying support, current implementation assumes we only have a single varying (gl_Position), command stream setup need be implemented for multi varying support
 * command stream setup for multi draw, flush at once
 * Mali450 initial support
+* PP uniform support, command stream need be setup for PP uniform
 ### kernel
 * PRIME export support
 * Mali450 initial support
