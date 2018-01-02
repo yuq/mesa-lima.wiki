@@ -40,11 +40,10 @@ https://github.com/enunes/buildroot-external-lima
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
   * force long last move to use reg
-* PP compiler needs more optimization, current implementation just make each calculation a new instruction, but PP ISA allows multi calculation in the same instruction
+* PP compiler optimization, add post scheduler instruction combination which combine multi instructions into one instruction
 * both GP and PP compiler need control flow and other un-implemented instruction support
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
-* fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup, Erico is working on it
 * command stream setup refine for multi FBO and dynamic buffer size
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * Mali450 fully support
@@ -69,6 +68,7 @@ https://github.com/enunes/buildroot-external-lima
 * command stream setup for multi draw, flush at once
 * Mali450 initial support
 * PP uniform support, command stream need be setup for PP uniform
+* fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
 ### kernel
 * PRIME export support
 * Mali450 initial support
