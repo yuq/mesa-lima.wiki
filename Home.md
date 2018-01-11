@@ -18,6 +18,7 @@ Be able to run the following OGL application:
   * Allwinner A20/H3
   * Rockchip RK3188 (offscreen)
 * Mali450
+  * Allwinner H5
   * Rockchip RK3328 (offscreen)
 
 ## Build and install
