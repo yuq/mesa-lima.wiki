@@ -46,7 +46,6 @@ https://github.com/enunes/buildroot-external-lima
 * texture support, both PP compiler and command stream need be changed
 * command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
 * command stream setup refine for multi FBO and dynamic buffer size
-* break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * Mali450 fully support
 * reverse engineering
   * PP uniform: confirm if data has to be fp16 and what's the double pointer for. Refer
@@ -70,6 +69,7 @@ https://github.com/enunes/buildroot-external-lima
 * Mali450 initial support
 * PP uniform support, command stream need be setup for PP uniform
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
+* break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 ### kernel
 * PRIME export support
 * Mali450 initial support
