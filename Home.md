@@ -17,7 +17,7 @@ Be able to run the following OGL application:
 * Mali400
   * Allwinner A20/H3
   * Rockchip RK3188 (offscreen)
-  * Exynos 4412 (offscreen)
+  * Exynos 4412
 * Mali450
   * Allwinner H5
   * Rockchip RK3328 (offscreen)
@@ -27,7 +27,7 @@ Be able to run the following OGL application:
 1. build Linux kernel with lima driver from: https://github.com/yuq/linux-lima
 2. build mesa with lima driver by:
 ```
-./configure --with-gallium-drivers=sun4i,lima --with-dri-drivers= \
+./configure --with-gallium-drivers=exynos,sun4i,lima --with-dri-drivers= \
   --with-platforms=drm,x11 --disable-xvmc --disable-vdpau --enable-debug
 ```
 ### buildroot
