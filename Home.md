@@ -7,11 +7,13 @@ Be able to run the following OGL application:
   * multi draw: https://github.com/yuq/gfx/tree/master/gbm-surface-draw
   * **kmscube**: https://github.com/yuq/kmscube
     * ./kmscube -d -D /dev/dri/renderD128
+    * ./kmscube -d -D /dev/dri/renderD128 -M rgba
 * on-screen rendering
   * PRIME export/import: https://github.com/enunes/mesa-test-programs/blob/master/gbm-bo-test.c
   * renderonly lib: https://github.com/enunes/mesa-test-programs/blob/master/eglkms.c
   * **kmscube**: https://cgit.freedesktop.org/mesa/kmscube/
     * ./kmscube
+    * ./kmscube -M rgba
 
 ## Tested on
 * Mali400
@@ -44,7 +46,7 @@ https://github.com/enunes/buildroot-external-lima
   * force long last move to use reg
 * PP compiler optimization, add post scheduler instruction combination which combine multi instructions into one instruction
 * both GP and PP compiler need control flow and other un-implemented instruction support
-* texture support, both PP compiler and command stream need be changed
+* texture mipmap support
 * command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
 * command stream setup refine for multi FBO and dynamic buffer size
 * Mali450 fully support
@@ -71,6 +73,7 @@ https://github.com/enunes/buildroot-external-lima
 * PP uniform support, command stream need be setup for PP uniform
 * fix render fail when buffer is 800x600, maybe due to buffer alignment or command stream setup
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
+* texture support, both PP compiler and command stream need be changed
 ### kernel
 * PRIME export support
 * Mali450 initial support
