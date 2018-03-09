@@ -43,23 +43,20 @@ https://github.com/enunes/buildroot-external-lima
 ## TODO
 ### mesa
 * Newly refined GP compiler needs optimization, code size can be ~40% smaller compared to close source driver output, main problem should be creating too many moves but too few reg load/store
-  * force long last move to use reg
 * PP compiler optimization, add post scheduler instruction combination which combine multi instructions into one instruction
 * both GP and PP compiler need control flow and other un-implemented instruction support
 * texture mipmap support
-* command stream setup for other OGL purpose like clear, blend, depth, MSAA, and etc.
+* Build a piglit test result list so that we can start clear them one by one.
 * Mali450 fully support
-* reverse engineering
-  * PP uniform: confirm if data has to be fp16 and what's the double pointer for. Refer
-    * https://github.com/yuq/mesa-lima/pull/11#issuecomment-352314647
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
-* New memory management for non-continuous buffer object
 * DRM syncobj support
 * Power management
 * Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency. If can't obtain the max mCLK freq from the GPU regs, we need to create a DTS entry for it
 * Mali450 fully support, include multi group GP/PP, DLBU and DMA
+* optimization
+  * maybe a page pool is better for memory allocation, can reference TTM's ttm_page_alloc.c
 
 ## Done
 ### mesa
@@ -77,6 +74,7 @@ https://github.com/enunes/buildroot-external-lima
 * PRIME export support
 * Mali450 initial support
 * New task scheduler which can create a per OGL context fence context. We can use the new drm_sched which is from amdgpu and will be adopted by etnaviv too. drm_sched should be in Linux kernel 4.16.
+* New memory management for non-continuous buffer object
 
 ## Reference
 * Lima offical site: https://limadriver.org/
