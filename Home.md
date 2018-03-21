@@ -53,7 +53,6 @@ https://github.com/enunes/buildroot-external-lima
 ### kernel
 * DRM syncobj support
 * Power management
-* Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency. If can't obtain the max mCLK freq from the GPU regs, we need to create a DTS entry for it
 * Mali450 fully support, include multi group GP/PP, DLBU and DMA
 * optimization
   * maybe a page pool is better for memory allocation, can reference TTM's ttm_page_alloc.c
@@ -75,6 +74,7 @@ https://github.com/enunes/buildroot-external-lima
 * Mali450 initial support
 * New task scheduler which can create a per OGL context fence context. We can use the new drm_sched which is from amdgpu and will be adopted by etnaviv too. drm_sched should be in Linux kernel 4.16.
 * New memory management for non-continuous buffer object
+* Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency.
 
 ## Reference
 * Lima offical site: https://limadriver.org/
