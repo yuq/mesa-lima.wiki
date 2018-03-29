@@ -5,6 +5,7 @@ Be able to run the following OGL application:
   * vertex shader uniform: https://github.com/yuq/gfx/tree/master/gbm-surface-move
   * multi varying: https://github.com/yuq/gfx/tree/master/gbm-surface-color
   * multi draw: https://github.com/yuq/gfx/tree/master/gbm-surface-draw
+  * FBO: https://github.com/yuq/gfx/tree/master/gbm-surface-fbo
   * **kmscube**: https://github.com/yuq/kmscube
     * ./kmscube -d -D /dev/dri/renderD128
     * ./kmscube -d -D /dev/dri/renderD128 -M rgba
@@ -18,18 +19,19 @@ Be able to run the following OGL application:
 ## Tested on
 * Mali400
   * Allwinner A20/H3
-  * Rockchip RK3188 (offscreen)
+  * Rockchip RK3188
   * Exynos 4412
 * Mali450
   * Allwinner H5
-  * Rockchip RK3328 (offscreen)
+  * Rockchip RK3328
+  * Amlogic S905X
 
 ## Build and install
 ### common process
 1. build Linux kernel with lima driver from: https://github.com/yuq/linux-lima
 2. build mesa with lima driver by:
 ```
-./configure --with-gallium-drivers=exynos,sun4i,lima --with-dri-drivers= \
+./configure --with-gallium-drivers=exynos,sun4i,meson,rockchip,lima --with-dri-drivers= \
   --with-platforms=drm,x11 --disable-xvmc --disable-vdpau --enable-debug
 ```
 ### buildroot
