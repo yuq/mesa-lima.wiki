@@ -50,6 +50,8 @@ https://github.com/enunes/buildroot-external-lima
 * texture mipmap support
 * Build a piglit test result list so that we can start clear them one by one.
 * Mali450 fully support
+* New mesa NIR changes will always lower io/alu to scalar which is not expected by PP, need merge scalar back to vector or create a PIPE_CAP to disable it, see
+  * https://www.mail-archive.com/mesa-dev@lists.freedesktop.org/msg189216.html
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
