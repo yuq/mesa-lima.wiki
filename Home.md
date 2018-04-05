@@ -37,6 +37,9 @@ Be able to run the following OGL application:
 ### buildroot
 For those who want to use buildroot:
 https://github.com/enunes/buildroot-external-lima
+### yocto
+meson metadata with lima driver and test apps:
+https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 
 ## Tool
 * dump the runtime close source mali driver memory for reverse engineering
