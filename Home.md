@@ -52,7 +52,6 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * both GP and PP compiler need control flow and other un-implemented instruction support
 * texture mipmap support
 * Build a piglit test result list so that we can start clear them one by one.
-* Mali450 fully support
 * New mesa NIR changes will always lower io/alu to scalar which is not expected by PP, need merge scalar back to vector or create a PIPE_CAP to disable it, see
   * https://www.mail-archive.com/mesa-dev@lists.freedesktop.org/msg189216.html
 * optimization
@@ -60,7 +59,6 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 ### kernel
 * DRM syncobj support
 * Power management
-* Mali450 fully support, include multi group GP/PP, DLBU and DMA
 * optimization
   * maybe a page pool is better for memory allocation, can reference TTM's ttm_page_alloc.c
 
@@ -76,12 +74,14 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * break the ABI come from libdrm_lima which is integrated into mesa for more efficiency especially the command submit interface
 * texture support, both PP compiler and command stream need be changed
 * command stream setup refine for multi FBO and dynamic buffer size
+* Mali450 fully support
 ### kernel
 * PRIME export support
 * Mali450 initial support
 * New task scheduler which can create a per OGL context fence context. We can use the new drm_sched which is from amdgpu and will be adopted by etnaviv too. drm_sched should be in Linux kernel 4.16.
 * New memory management for non-continuous buffer object
 * Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency.
+* Mali450 fully support, include multi group GP/PP, DLBU
 
 ## Reference
 * Lima offical site: https://limadriver.org/
