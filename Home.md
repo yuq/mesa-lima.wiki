@@ -15,6 +15,9 @@ Be able to run the following OGL application:
   * **kmscube**: https://cgit.freedesktop.org/mesa/kmscube/
     * ./kmscube
     * ./kmscube -M rgba
+  * **glmark2**: https://github.com/glmark2/glmark2
+    * glmark2-drm -b build
+    * glmark2-es2-drm -b build
 
 ## Tested on
 * Mali400
