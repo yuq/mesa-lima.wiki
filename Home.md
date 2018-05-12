@@ -87,5 +87,8 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * Mali450 fully support, include multi group GP/PP, DLBU
 
 ## Reference
-* Lima offical site: https://limadriver.org/
+* Lima offical site: http://web.archive.org/web/20180106112822/http://limadriver.org/
 * compiler: https://gitorious.org/open-gpu-tools/cwabbotts-open-gpu-tools/ 
+
+## Donation
+https://paypal.me/yuq825
