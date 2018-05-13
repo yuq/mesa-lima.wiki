@@ -15,6 +15,7 @@ Be able to run the following OGL application:
   * **kmscube**: https://cgit.freedesktop.org/mesa/kmscube/
     * ./kmscube
     * ./kmscube -M rgba
+    * ./kmscube -A
   * **glmark2**: https://github.com/glmark2/glmark2
     * glmark2-drm -b build
     * glmark2-es2-drm -b build
@@ -57,13 +58,13 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * Build a piglit test result list so that we can start clear them one by one.
 * New mesa NIR changes will always lower io/alu to scalar which is not expected by PP, need merge scalar back to vector or create a PIPE_CAP to disable it, see
   * https://www.mail-archive.com/mesa-dev@lists.freedesktop.org/msg189216.html
+* Tiled texture format support
 * optimization
   * thread rendering that has dedicated render thread to submit command
 ### kernel
-* DRM syncobj support
 * Power management
-* optimization
-  * maybe a page pool is better for memory allocation, can reference TTM's ttm_page_alloc.c
+* TTM buffer eviction/swap support, need to investigate if GP/PP support MMU fault recovery
+* Dump buffer support
 
 ## Done
 ### mesa
@@ -78,6 +79,7 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * texture support, both PP compiler and command stream need be changed
 * command stream setup refine for multi FBO and dynamic buffer size
 * Mali450 fully support
+* EGL_ANDROID_native_fence_sync support
 ### kernel
 * PRIME export support
 * Mali450 initial support
@@ -85,6 +87,8 @@ https://github.com/superna9999/meta-meson/tree/topic/mesa-lima
 * New memory management for non-continuous buffer object
 * Different GPU mCLK frequency setup, current GPU mCLK frequency is the default frequency when system boot, but GPU should be able to run on a higher frequency.
 * Mali450 fully support, include multi group GP/PP, DLBU
+* submit support syn fd dep
+* use TTM as MM
 
 ## Reference
 * Lima offical site: http://web.archive.org/web/20180106112822/http://limadriver.org/
